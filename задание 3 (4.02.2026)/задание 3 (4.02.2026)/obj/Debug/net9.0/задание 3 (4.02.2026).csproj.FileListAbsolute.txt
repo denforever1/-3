@@ -1,0 +1,14 @@
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\bin\Debug\net9.0\задание 3 (4.02.2026).exe
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\bin\Debug\net9.0\задание 3 (4.02.2026).deps.json
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\bin\Debug\net9.0\задание 3 (4.02.2026).runtimeconfig.json
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\bin\Debug\net9.0\задание 3 (4.02.2026).dll
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\bin\Debug\net9.0\задание 3 (4.02.2026).pdb
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).AssemblyInfoInputs.cache
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).AssemblyInfo.cs
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).csproj.CoreCompileInputs.cache
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).dll
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\refint\задание 3 (4.02.2026).dll
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).pdb
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\задание 3 (4.02.2026).genruntimeconfig.cache
+C:\Users\danii\source\repos\задание 3 (4.02.2026)\задание 3 (4.02.2026)\obj\Debug\net9.0\ref\задание 3 (4.02.2026).dll
